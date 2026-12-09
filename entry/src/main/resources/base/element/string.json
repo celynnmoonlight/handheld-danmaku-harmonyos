@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "手持弹幕主模块，提供弹幕编辑与全屏滚动展示能力"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "手持弹幕应用入口，负责加载主页面"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "手持弹幕"
+    }
+  ]
+}

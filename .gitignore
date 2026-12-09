@@ -1,0 +1,62 @@
+# ---- 操作系统 / 编辑器 ----
+.DS_Store
+**/.DS_Store
+Thumbs.db
+/.idea/
+**/.idea/
+*.iml
+/.vscode/
+*.swp
+*~
+
+# ---- IDE 与构建工具缓存（可能含本机绝对路径）----
+/.hvigor/
+**/.hvigor/
+/.clangd
+/.clang-format
+/.clang-tidy
+/.appanalyzer
+/.cxx
+**/.cxx
+**/.test
+**/.preview
+
+# ---- 本地配置（可能含路径、账号、密钥）----
+local.properties
+**/local.properties
+.env
+.env.*
+!.env.example
+
+# ---- 签名材料：一律禁止入库 ----
+*.p12
+*.pfx
+*.pem
+*.key
+*.cer
+*.p7b
+*.jks
+*.keystore
+*.csr
+*.mobileprovision
+**/signingConfigs/
+**/certificate/
+**/signature/
+
+# ---- 依赖 ----
+/node_modules
+/oh_modules
+**/oh_modules
+**/node_modules
+
+# ---- 构建产物（含编译缓存、本机路径记录、未签名 HAP）----
+**/build/
+**/outputs/
+*.hap
+*.hsp
+*.app
+
+# ---- 日志与临时文件 ----
+*.log
+*.tmp
+.temp/

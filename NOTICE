@@ -1,0 +1,8 @@
+手持弹幕 / Handheld Danmaku for HarmonyOS
+Copyright 2026 Hachimi Moonlight (celynnmoonlight)
+
+本项目基于 DevEco Studio 生成的 OpenHarmony Stage 模型应用模板创建。模板附带的初始代码，例如 EntryAbility.ets、EntryBackupAbility.ets 及默认资源文件，版权归 Huawei Device Co., Ltd. 所有，文件头保留原有 Apache License 2.0 声明，未作删改。
+
+项目自身的业务代码与文档同样以 Apache License 2.0 授权，完整条款见 LICENSE 文件。
+
+第三方依赖仅用于开发期测试：@ohos/hypium 与 @ohos/hamock，来自 OpenHarmony ohpm 仓库，版本与完整性校验值见 oh-package-lock.json5。应用运行时不引入任何三方依赖。
